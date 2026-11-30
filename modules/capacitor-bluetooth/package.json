@@ -52,7 +52,7 @@
     },
     "devDependencies": {
         "@capacitor-community/bluetooth-le": "^8.4.0",
-        "@capacitor/core": "^8.6.2",
+        "@capacitor/core": "^8.6.3",
         "@openhps/core": "^1.0.16",
         "@openhps/rf": "^1.1.1",
         "cross-env": "^10.0.0"
